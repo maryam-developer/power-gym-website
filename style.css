@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eeeeee;
+    text-align: center;
+}
+
+nav {
+    background: #171717;
+    padding: 20px;
+}
+
+nav h2 {
+    color: orange;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.hero {
+    background: #292929;
+    color: white;
+    padding: 90px 10px;
+}
+
+.btn {
+    background: orange;
+    color: black;
+    padding: 12px;
+    text-decoration: none;
+}
+
+h1 {
+    margin-top: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+}
+
+.cards div, .contact {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
